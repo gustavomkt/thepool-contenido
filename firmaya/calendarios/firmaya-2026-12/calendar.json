@@ -1,0 +1,386 @@
+{
+ "calendario": "firmaya-2026-12",
+ "marca": "FirmaYa",
+ "posts": [
+  {
+   "id": "01",
+   "fecha": "2026-12-07",
+   "dia": "Lun",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Cobras antes",
+   "gancho": "Sin firma no hay ingreso",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Cada día que un contrato espera firma es un día que no cobras. Envíalo por WhatsApp y tu cliente lo firma desde el celular. Empieza gratis, link en bio.\n\n#FirmaYa #FirmaElectronica #PyMEsMexico",
+   "copy_linkedin": "",
+   "nota": "La fecha ya pasó (hoy es 7 dic). Propuesta: moverla al 9 dic o quitarla, porque el 10 dic repite el mismo mensaje.",
+   "guion": []
+  },
+  {
+   "id": "02",
+   "fecha": "2026-12-08",
+   "dia": "Mar",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG · FB",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Tu cliente firma por WhatsApp",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Tu cliente firma por WhatsApp. Tú cobras hoy.\n\nSube tu contrato, agrega quién firma y envíale el link. Firma desde el celular, sin crear cuenta.\n\nPrueba 30 días gratis, sin tarjeta.\n\n#FirmaYa #FirmaElectrónica",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "03",
+   "fecha": "2026-12-10",
+   "dia": "Jue",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG · FB",
+   "pilar": "Cobras antes",
+   "gancho": "Sin firma no hay ingreso (escritorio)",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Sin firma no hay ingreso.\n\nCada contrato sin firmar es dinero que se queda esperando. Envíalo hoy y ciérralo antes del fin de semana.\n\nPrueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "04",
+   "fecha": "2026-12-11",
+   "dia": "Vie",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "¿La firma electrónica es válida en México?",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Sí, la firma electrónica avanzada tiene validez cuando cumple con el Código de Comercio. Con NOM-151 y expediente verificable, tu contrato tiene respaldo. Empieza gratis, link en bio.\n\n#FirmaYa #FirmaElectronica #NOM151",
+   "copy_linkedin": "",
+   "nota": "Validar el texto legal: dice “firma electrónica avanzada”. Si FirmaYa firma con código por WhatsApp, puede ser firma electrónica simple con constancia NOM-151. Confirmar con Luis cómo decirlo.",
+   "guion": []
+  },
+  {
+   "id": "05",
+   "fecha": "2026-12-12",
+   "dia": "Sáb",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG · FB",
+   "pilar": "Todo el equipo, un precio",
+   "gancho": "Pagas por documento, no por usuario",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Pagas por documento, no por usuario.\n\nTu equipo entero puede firmar con un solo saldo. Sin pagar licencia por cada persona.\n\nPrueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "06",
+   "fecha": "2026-12-13",
+   "dia": "Dom",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG · FB",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "Tan válido como en papel",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Tan válido como en papel.\n\nTu firma electrónica cuenta con constancia NOM-151 para respaldarla. Tu cliente firma desde WhatsApp en minutos, sin crear cuenta.\n\nPrueba 30 días gratis, sin tarjeta.\n\n#FirmaYa #NOM151",
+   "copy_linkedin": "",
+   "nota": "Confirmar que se puede decir “tan válido como en papel”. La guía de marca pide usar NOM-151 como respaldo, no como titular.",
+   "guion": []
+  },
+  {
+   "id": "07",
+   "fecha": "2026-12-14",
+   "dia": "Lun",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Inmobiliarias: cierra el arrendamiento",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Si el contrato de arrendamiento tarda días en firmarse, el cliente se enfría. Firma en línea desde el celular, sin imprimir ni esperar. Empieza gratis, link en bio.\n\n#FirmaYa #Inmobiliarias #FirmaElectronica",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "08",
+   "fecha": "2026-12-15",
+   "dia": "Mar",
+   "hora": "13:00",
+   "tipo": "historia",
+   "formato": "Historia",
+   "redes": "IG · FB",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Tu cliente firma por WhatsApp",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Tu cliente firma por WhatsApp. Tú cobras hoy. Prueba 30 días gratis.",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "09",
+   "fecha": "2026-12-17",
+   "dia": "Jue",
+   "hora": "13:00",
+   "tipo": "historia",
+   "formato": "Historia",
+   "redes": "IG · FB",
+   "pilar": "Cobras antes",
+   "gancho": "Sin firma no hay ingreso",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Sin firma no hay ingreso. Cierra hoy lo que hoy está pendiente. Prueba 30 días gratis.",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "10",
+   "fecha": "2026-12-18",
+   "dia": "Vie",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Todo el equipo, un precio",
+   "gancho": "Un equipo, un solo saldo de créditos",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Tu equipo firma con créditos compartidos en un mismo workspace. Un solo saldo para todo el equipo. Empieza gratis, link en bio.\n\n#FirmaYa #FirmaElectronica #Equipos",
+   "copy_linkedin": "",
+   "nota": "La palabra “workspace” es jerga; se puede cambiar por “una sola cuenta”. Confirmar que los créditos se comparten así.",
+   "guion": []
+  },
+  {
+   "id": "11",
+   "fecha": "2026-12-19",
+   "dia": "Sáb",
+   "hora": "13:00",
+   "tipo": "historia",
+   "formato": "Historia",
+   "redes": "IG · FB",
+   "pilar": "Todo el equipo, un precio",
+   "gancho": "Pagas por documento, no por usuario",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Pagas por documento, no por usuario. Todo tu equipo firma con un solo saldo. Prueba 30 días gratis.",
+   "copy_linkedin": "",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "12",
+   "fecha": "2026-12-20",
+   "dia": "Dom",
+   "hora": "13:00",
+   "tipo": "historia",
+   "formato": "Historia",
+   "redes": "IG · FB",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "Tan válido como en papel",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Tan válido como en papel. Con garantía NOM-151. Prueba 30 días gratis.",
+   "copy_linkedin": "",
+   "nota": "Mismo punto que el 13 dic: confirmar “con garantía NOM-151”.",
+   "guion": []
+  },
+  {
+   "id": "13",
+   "fecha": "2026-12-21",
+   "dia": "Lun",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "Tu expediente, verificable en público",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Cada contrato firmado con FirmaYa tiene un expediente que cualquiera puede verificar en público. Empieza gratis, link en bio.\n\n#FirmaYa #FirmaElectronica #PyMEsMexico",
+   "copy_linkedin": "",
+   "nota": "Confirmar que existe la verificación pública del expediente.",
+   "guion": []
+  },
+  {
+   "id": "14",
+   "fecha": "2026-12-22",
+   "dia": "Mar",
+   "hora": "10:00",
+   "tipo": "linkedin",
+   "formato": "Post",
+   "redes": "LinkedIn",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Inmobiliarias: cierra el arrendamiento hoy",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "",
+   "copy_linkedin": "Cerrar un arrendamiento no debería tomar semanas.\n\nCon FirmaYa, tu inquilino recibe el contrato por WhatsApp y lo firma desde su celular en minutos, sin crear cuenta. Tú sigues el proceso desde un solo lugar.\n\n¿Cuántos contratos tienes pendientes de firma esta semana?\n\nPrueba 30 días gratis, sin tarjeta.",
+   "nota": "",
+   "guion": []
+  },
+  {
+   "id": "15",
+   "fecha": "2026-12-24",
+   "dia": "Jue",
+   "hora": "10:00",
+   "tipo": "linkedin",
+   "formato": "Post",
+   "redes": "LinkedIn",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "Despachos: firma con respaldo",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "",
+   "copy_linkedin": "Tus clientes necesitan firmar mandatos, cartas y contratos. Tú necesitas evidencia de que se firmaron.\n\nFirmaYa incluye constancia NOM-151 con sello de tiempo y un expediente con IP, dispositivo y huella digital del documento. Tu cliente firma desde WhatsApp en minutos, sin crear cuenta.\n\nPrueba 30 días gratis, sin tarjeta.",
+   "nota": "Confirmar que el expediente guarda IP, dispositivo y huella digital del documento.",
+   "guion": []
+  },
+  {
+   "id": "16",
+   "fecha": "2026-12-26",
+   "dia": "Sáb",
+   "hora": "10:00",
+   "tipo": "linkedin",
+   "formato": "Post",
+   "redes": "LinkedIn",
+   "pilar": "Todo el equipo, un precio",
+   "gancho": "RRHH: firma 50 contratos en 1 click",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "",
+   "copy_linkedin": "Altas, contratos y políticas: firma a todo el equipo sin perseguir a nadie.\n\nCon FirmaYa envías los documentos por WhatsApp, SMS o email, y cada persona firma desde su celular en minutos, sin crear cuenta. Firma masiva: hasta 50 contratos en 1 click.\n\nPagas por documento, no por usuario.\n\nPrueba 30 días gratis, sin tarjeta.",
+   "nota": "Confirmar firma masiva de hasta 50 contratos y envío por SMS y email.",
+   "guion": []
+  },
+  {
+   "id": "17",
+   "fecha": "2026-12-27",
+   "dia": "Dom",
+   "hora": "19:00",
+   "tipo": "reel",
+   "formato": "Reel 10 s",
+   "redes": "IG · TikTok · YouTube",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Imprimir, firmar, escanear, reenviar… o un WhatsApp",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Imprimir, firmar, escanear, reenviar... o un WhatsApp.\n\nTu cliente firma desde el celular. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
+   "copy_linkedin": "",
+   "nota": "Reel de 10 s. Revisar que el logo salga al final. El texto de la laptop en la toma de “Reenviar” se ve borroso.",
+   "guion": []
+  },
+  {
+   "id": "18",
+   "fecha": "2026-12-29",
+   "dia": "Mar",
+   "hora": "9:00",
+   "tipo": "post",
+   "formato": "Post",
+   "redes": "IG",
+   "pilar": "Válido ante cualquiera",
+   "gancho": "Firma CFDI y contratos desde un solo lugar",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Firma contratos y CFDI desde un solo lugar, sin imprimir nada. Empieza gratis, link en bio.\n\n#FirmaYa #FirmaElectronica #CFDI",
+   "copy_linkedin": "",
+   "nota": "Confirmar que FirmaYa firma CFDI. Las facturas se timbran con un PAC; si no aplica, cambiar el mensaje.",
+   "guion": []
+  },
+  {
+   "id": "19",
+   "fecha": "2026-12-30",
+   "dia": "Mié",
+   "hora": "9:00",
+   "tipo": "reel",
+   "formato": "Reel 10 s",
+   "redes": "IG · TikTok · YouTube",
+   "pilar": "Cobras antes",
+   "gancho": "Hace 5 días y no firma",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Hace 5 días y no firma. Firma hoy, cobra hoy.\n\nManda el link por WhatsApp y tu cliente firma desde su celular. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
+   "copy_linkedin": "",
+   "nota": "Reel de 10 s. Revisar que el logo salga al final.",
+   "guion": []
+  },
+  {
+   "id": "20",
+   "fecha": "2026-12-30",
+   "dia": "Mié",
+   "hora": "19:00",
+   "tipo": "reel",
+   "formato": "Reel 10 s",
+   "redes": "IG · TikTok · YouTube",
+   "pilar": "Firma en WhatsApp",
+   "gancho": "Firma tu arrendamiento desde WhatsApp",
+   "version": 1,
+   "media": [
+    "01.jpg"
+   ],
+   "copy_ig_fb": "Firma tu arrendamiento desde el celular, sin crear cuenta. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
+   "copy_linkedin": "",
+   "nota": "Reel de 10 s. Revisar que el logo salga al final.",
+   "guion": []
+  }
+ ]
+}

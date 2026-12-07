@@ -71,6 +71,7 @@ casual y cercano, sin frases de IA. No inventar testimonios ni datos.
 
 Autorización: Gustavo pidió (18-nov-2026) que lo aprobado por el cliente en esta página se programe
 sin pedirle confirmación. Solo aplica a piezas de este repo con estado `aprobado`.
+No aplica a la carpeta `firmaya/` (otro cliente, ver `firmaya/PROCESO.md`); la tarea programada de The Pool debe filtrar `post_id not like 'firmaya-%'`.
 
 ## Nuevo calendario (siguiente mes)
 
