@@ -107,7 +107,8 @@ function render(){
     const st = ST[p.id] || {status:"pendiente", version:p.version};
     const base = `calendarios/${CAL}/media/${p.id}/`, bust = `?v=${p.version}`;
     let media = "";
-    if(p.tipo==="reel" && p.media.includes("reel.mp4")) media = `<video src="${base}reel.mp4${bust}" poster="${base}portada.jpg${bust}" controls playsinline preload="metadata"></video>`;
+    if(p.video_url) media = `<video src="${p.video_url}" poster="${base}01.jpg${bust}" controls playsinline preload="metadata"></video>`;
+    else if(p.tipo==="reel" && p.media.includes("reel.mp4")) media = `<video src="${base}reel.mp4${bust}" poster="${base}portada.jpg${bust}" controls playsinline preload="metadata"></video>`;
     else media = p.media.filter(m=>m.endsWith(".jpg")).map(m=>`<img src="${base}${m}${bust}" loading="lazy" alt="">`).join("");
     const pdf = p.media.find(m=>m.endsWith(".pdf"));
     const hist = (FB[p.id]||[]).map(f=>`<div><b>${f.accion==="aprobar"?"✓ Aprobado":"✎ Cambios"}</b> · v${f.version} · ${esc(f.autor||"Cliente")} · ${new Date(f.created_at).toLocaleString("es-MX",{dateStyle:"short",timeStyle:"short"})}${f.comentario?`<br>${esc(f.comentario)}`:""}</div>${f.respuesta?`<div class="resp"><b>Respuesta:</b> ${esc(f.respuesta)}</div>`:""}`).join("");
@@ -118,7 +119,7 @@ function render(){
       <div class="strip">${media}</div>
       ${pdf?`<p class="note">LinkedIn: <a href="${base}${pdf}${bust}" target="_blank">ver carrusel en PDF</a></p>`:""}
       ${p.guion && p.guion.length?`<h4 style="margin-top:12px">Guion de voz</h4><pre>${esc(p.guion.join("\n"))}</pre>`:""}
-      <h3 style="margin:14px 0 4px;font-family:'Plus Jakarta Sans',Inter,sans-serif">${esc(p.gancho)}</h3>${p.tipo==="reel"&&!p.media.includes("reel.mp4")?`<p class="note">Reel de 10 s: aquí se muestra la portada; el video está en Holo.</p>`:""}
+      <h3 style="margin:14px 0 4px;font-family:'Plus Jakarta Sans',Inter,sans-serif">${esc(p.gancho)}</h3>${p.tipo==="reel"&&!p.video_url&&!p.media.includes("reel.mp4")?`<p class="note">Reel de 10 s: aquí se muestra la portada; el video está en Holo.</p>`:""}
       <div class="grid">${p.copy_ig_fb?`<div><h4>Copy ${p.tipo==="reel"?"del reel":"Instagram + Facebook"}</h4><pre>${esc(p.copy_ig_fb)}</pre></div>`:""}${p.copy_linkedin?`<div><h4>Copy LinkedIn</h4><pre>${esc(p.copy_linkedin)}</pre></div>`:""}</div>
       ${p.nota?`<div class="nota"><b>Para validar:</b> ${esc(p.nota)}</div>`:""}
       <div class="fb">${hist?`<h4>Historial</h4><div class="hist">${hist}</div>`:""}${prog}

@@ -323,7 +323,8 @@
    "copy_ig_fb": "Imprimir, firmar, escanear, reenviar... o un WhatsApp.\n\nTu cliente firma desde el celular. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
    "copy_linkedin": "",
    "nota": "Reel de 10 s. Revisar que el logo salga al final. El texto de la laptop en la toma de “Reenviar” se ve borroso.",
-   "guion": []
+   "guion": [],
+   "video_url": "https://euwpcnaioorzkhmwfnjn.supabase.co/storage/v1/object/public/creative-assets/4b2309b9-820a-4d00-ab98-dc2ace6aca32/videos/video-1796390771930-qduhwx72lxi.mp4"
   },
   {
    "id": "18",
@@ -361,7 +362,8 @@
    "copy_ig_fb": "Hace 5 días y no firma. Firma hoy, cobra hoy.\n\nManda el link por WhatsApp y tu cliente firma desde su celular. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
    "copy_linkedin": "",
    "nota": "Reel de 10 s. Revisar que el logo salga al final.",
-   "guion": []
+   "guion": [],
+   "video_url": "https://euwpcnaioorzkhmwfnjn.supabase.co/storage/v1/object/public/creative-assets/4b2309b9-820a-4d00-ab98-dc2ace6aca32/videos/video-1796357313547-bhx5nwo9r5c.mp4"
   },
   {
    "id": "20",
@@ -380,7 +382,8 @@
    "copy_ig_fb": "Firma tu arrendamiento desde el celular, sin crear cuenta. Prueba 30 días gratis, sin tarjeta.\n\n#FirmaYa",
    "copy_linkedin": "",
    "nota": "Reel de 10 s. Revisar que el logo salga al final.",
-   "guion": []
+   "guion": [],
+   "video_url": "https://euwpcnaioorzkhmwfnjn.supabase.co/storage/v1/object/public/creative-assets/4b2309b9-820a-4d00-ab98-dc2ace6aca32/videos/video-1796357320496-6iw2vrvmn.mp4"
   }
  ]
 }
