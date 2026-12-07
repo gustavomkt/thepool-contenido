@@ -78,7 +78,7 @@ async function sb(path, opt={}){
   if(!r.ok) throw new Error((j && (j.message||j.hint)) || r.statusText);
   return j;
 }
-let CAL, DATA, ST = {}, FB = {};
+let CAL, DATA, ST = {}, FB = {}, PFX = null;
 async function load(){
   const list = await fetch("calendarios/calendarios.json?"+Date.now()).then(r=>r.json());
   const sel = document.getElementById("cal");
@@ -86,9 +86,10 @@ async function load(){
   CAL = qs.get("cal") || list[list.length-1].id; sel.value = CAL;
   sel.onchange = () => { qs.set("cal", sel.value); location.search = qs.toString(); };
   DATA = await fetch(`calendarios/${CAL}/calendar.json?`+Date.now()).then(r=>r.json());
+  if(PFX===null){ try{ await sb("fy_posts?select=id&limit=1"); PFX="fy_"; }catch(e){ PFX=""; } }
   const [posts, fb] = await Promise.all([
-    sb(`posts?calendario=eq.${CAL}&select=*`),
-    sb(`feedback?post_id=like.${encodeURIComponent(CAL)}*&select=*&order=created_at.asc`)
+    sb(`${PFX}posts?calendario=eq.${CAL}&select=*`),
+    sb(`${PFX}feedback?post_id=like.${encodeURIComponent(CAL)}*&select=*&order=created_at.asc`)
   ]);
   ST = Object.fromEntries(posts.map(p=>[p.num,p]));
   FB = {}; fb.forEach(f=>{ const n=f.post_id.split("/")[1]; (FB[n]=FB[n]||[]).push(f); });
@@ -141,7 +142,7 @@ async function send(id, accion){
   try{ localStorage.setItem("fy_nombre", nombre); }catch(e){}
   document.querySelectorAll(`#p${id} button`).forEach(b=>b.disabled=true);
   try{
-    await sb("rpc/enviar_feedback", {method:"POST", body:JSON.stringify({p_token:TOKEN, p_post:`${CAL}/${id}`, p_accion:accion, p_comentario:com, p_autor:nombre})});
+    await sb(`rpc/${PFX}enviar_feedback`, {method:"POST", body:JSON.stringify({p_token:TOKEN, p_post:`${CAL}/${id}`, p_accion:accion, p_comentario:com, p_autor:nombre})});
     toast(accion==="aprobar"?"Aprobado. Se programará en sus redes.":"Listo, recibimos tus cambios.");
     await load(); document.getElementById("p"+id).scrollIntoView();
   }catch(e){ toast("Error: "+e.message); document.querySelectorAll(`#p${id} button`).forEach(b=>b.disabled=false); }
