@@ -71,6 +71,16 @@ def clip(img, seconds, out, zoom_in=True):
     z = f"min(1+0.12*on/{n},1.12)" if zoom_in else f"max(1.12-0.12*on/{n},1)"
     run(f'ffmpeg -y -loop 1 -i "{tmp}" -vf "zoompan=z=\'{z}\':x=\'iw/2-(iw/zoom/2)\':y=\'ih/2-(ih/zoom/2)\':d={n}:s={W}x{H}:fps={FPS},format=yuv420p" -frames:v {n} -c:v libx264 -preset veryfast -crf 20 "{out}"')
 
+def mezcla(voz, musica, total, out):
+    """Voz al frente; la música baja sola cuando hay voz (ducking) y sube en las pausas y el cierre."""
+    fc = (f"[0:a]loudnorm=I=-16:TP=-2,aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},asplit[v][sc];"
+          f"[1:a]aresample=44100,aformat=channel_layouts=stereo,dynaudnorm=f=400:g=9,loudnorm=I=-21:TP=-5,aresample=44100,"
+          f"atrim=0:{total:.2f},afade=t=out:st={total - 1.2:.2f}:d=1.2[m];"
+          f"[m][sc]sidechaincompress=threshold=0.05:ratio=2.5:attack=25:release=350[md];"
+          f"[v][md]amix=inputs=2:normalize=0,alimiter=limit=0.89:level=false[a]")
+    run(f'ffmpeg -y -i "{voz}" -i "{musica}" -filter_complex "{fc}" -map "[a]" -ar 44100 "{out}"')
+    return out
+
 def build(p, audio):
     wd = OUT + f"{p['id']}_{p['fecha']}_reel/"; tmpd = wd + "tmp/"; os.makedirs(tmpd, exist_ok=True)
     texts = [t for t, _ in p["voz"]]
@@ -91,13 +101,15 @@ def build(p, audio):
         sp = tmpd + f"s{bi:02d}.png"; sub_png(t.replace("diez por ciento","10%").replace("Goldsmith cuarenta","Goldsmith 40"), sp); overlays.append((sp, a, b))
     lst = tmpd + "list.txt"; open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
     run(f'ffmpeg -y -f concat -safe 0 -i "{lst}" -c copy "{tmpd}base.mp4"')
+    if p.get("musica"):
+        audio = mezcla(audio, os.path.join(os.path.dirname(os.path.abspath(__file__)), "musica", p["musica"]), total, tmpd + "mezcla.wav")
     hp = tmpd + "hook.png"; hook_png(p["hook"], hp)
     ins = f'-i "{tmpd}base.mp4" -i "{audio}" -i "{hp}" ' + " ".join(f'-i "{o[0]}"' for o in overlays)
     fc = "[0:v][2:v]overlay=0:0:enable='lt(t,2.6)'[v0]"; last = "v0"
     for i, (_, a, b) in enumerate(overlays):
         fc += f";[{last}][{i+3}:v]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[v{i+1}]"; last = f"v{i+1}"
     out = wd + f"ThePool_reel_{p['id']}.mp4"
-    run(f'ffmpeg -y {ins} -filter_complex "{fc};[1:a]apad=pad_dur=0.8[a]" -map "[{last}]" -map "[a]" -t {total:.2f} -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "{out}"')
+    run(f'ffmpeg -y {ins} -filter_complex "{fc};[1:a]apad=whole_dur={total:.2f}[a]" -map "[{last}]" -map "[a]" -t {total:.2f} -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "{out}"')
     open(wd + "caption_ig_fb.txt", "w").write(p["ig"]); open(wd + "caption_linkedin.txt", "w").write(p["li"])
     # portada (cover) para el feed
     cov = Image.open(P + next(i for _, ims in p["voz"] for i in ims if i != "END")).convert("RGB")

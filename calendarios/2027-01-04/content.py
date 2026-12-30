@@ -15,7 +15,7 @@ POSTS = [
 dict(id="01", fecha="2027-01-04", dia="Lun", tipo="carrusel", pilar="Opciones · Precios",
  slides=[
   dict(t="cover", img="Pol_of3_cap4_1.jpg", eyebrow="PRECIOS 2027", title="¿CUÁNTO\nCUESTA UNA\nOFICINA?", sub="Desliza y busca tu tamaño"),
-  dict(t="price", img="Ins_portada.jpg", eyebrow="2 PERSONAS · DESDE", price="$9,000", unit="+ IVA / MES", body="En Insurgentes Sur, Bosques e Interlomas."),
+  dict(t="price", img="Ins_of2_cap2_0.jpg", eyebrow="2 PERSONAS · DESDE", price="$9,000", unit="+ IVA / MES", body="En Insurgentes Sur, Bosques e Interlomas."),
   dict(t="price", img="SRa_portada.jpg", eyebrow="4 PERSONAS · DESDE", price="$14,000", unit="+ IVA / MES", body="En San Rafael, cerca de Reforma."),
   dict(t="price", img="Bos_of9_cap6_1.jpg", eyebrow="6 PERSONAS · DESDE", price="$24,000", unit="+ IVA / MES", body="En Bosques de las Lomas."),
   dict(t="list", eyebrow="EN TODAS LAS SEDES", title="Lo que ya\nviene incluido", items=["Muebles", "Internet", "Impresora", "Cafetería"], note=NOTA),
@@ -50,13 +50,13 @@ Precios + IVA, sujeto a disponibilidad. thepool.mx
 
 dict(id="02", fecha="2027-01-06", dia="Mié", tipo="reel", pilar="Sedes · Todas",
  voz=[
-  ("Enero otra vez. Y otra vez el tráfico.", ["Pol_of19_cap8_1.jpg"]),
-  ("¿Y si este año la oficina te quedara cerca?", ["Pol_of9_cap5_1.jpg"]),
+  ("Enero otra vez. Y otra vez el tráfico.", ["Pol_of10_cap3_0.jpg"]),
+  ("¿Y si este año la oficina te quedara cerca?", ["Ins_of55_cap4_0.jpg"]),
   ("Estamos en Insurgentes Sur, en San Rafael y en Polanco.", ["Ins_portada.jpg", "SRa_portada.jpg", "Pol_portada.jpg"]),
   ("También en Bosques y en Interlomas.", ["Bos_portada.jpg", "Int_portada.jpg"]),
   ("Elige la que te quede más cerca y ven a conocerla.", ["END"]),
  ],
- hook="ESTE AÑO, LA OFICINA CERCA",
+ musica="fondo-01.mp3", hook="ESTE AÑO, LA OFICINA CERCA",
  ig="""Propósito realista: pasar menos tiempo en el coche.
 
 Tenemos 5 sedes: Insurgentes Sur, San Rafael, Polanco, Bosques e Interlomas.
@@ -78,7 +78,9 @@ dict(id="03", fecha="2027-01-08", dia="Vie", tipo="carrusel", pilar="Sedes · In
  slides=[
   dict(t="cover", img="Ins_portada.jpg", eyebrow="INSURGENTES SUR", title="TU OFICINA\nFRENTE A\nGALERÍAS.", sub="Desliza"),
   dict(t="list", eyebrow="CÓMO LLEGAS", title="Metro,\nMetrobús\no coche", items=["Metro Insurgentes Sur", "Metrobús Félix Cuevas", "Estacionamiento en el edificio", "El Parque Hundido, cerca para salir a caminar"], note="Av. Insurgentes Sur 1391, Centro Armand"),
-  dict(t="list", eyebrow="OFICINAS PRIVADAS", title="De 2 a 8\npersonas", items=["2 personas: desde $9,000", "4 personas: desde $17,200", "6 y 8 personas: pregúntanos por disponibilidad"], note=NOTA),
+  dict(t="photo", img="Ins_of2_cap2_0.jpg", kicker="INSURGENTES SUR · OFICINA 2", title="Para 2 personas", body="$9,000 al mes + IVA. Sujeto a disponibilidad."),
+  dict(t="photo", img="Ins_of55_cap4_0.jpg", kicker="INSURGENTES SUR · OFICINA 55", title="Para 4 personas", body="$17,200 al mes + IVA. Sujeto a disponibilidad."),
+  dict(t="photo", img="Ins_of51_cap6_0.jpg", kicker="INSURGENTES SUR · OFICINA 51", title="Para 6 personas", body="$25,800 al mes + IVA. Sujeto a disponibilidad."),
   dict(t="list", eyebrow="EN LA SEDE", title="Lo que\ntienes a\nla mano", items=["Café incluido", "Cabinas para tus llamadas", "Luz natural", "Tu perro es bienvenido"]),
   dict(t="cta", title="VEN A\nCONOCERLA", body="Agenda tu recorrido y te enseñamos las oficinas disponibles."),
  ],
@@ -111,7 +113,7 @@ Precios + IVA, sujeto a disponibilidad.
 # ---------------- SEMANA 2 ----------------
 dict(id="04", fecha="2027-01-11", dia="Lun", tipo="carrusel", pilar="Opciones · Guía",
  slides=[
-  dict(t="cover", img="Pol_of12_cap3_1.jpg", eyebrow="GUÍA RÁPIDA", title="5 PREGUNTAS\nANTES DE\nRENTAR.", sub="Guárdala para tu próximo recorrido"),
+  dict(t="cover", img="Pol_of7_cap12_0.jpg", eyebrow="GUÍA RÁPIDA", title="5 PREGUNTAS\nANTES DE\nRENTAR.", sub="Guárdala para tu próximo recorrido"),
   dict(t="list", eyebrow="PREGUNTA 1 Y 2", title="El costo\nreal", items=["¿Qué incluye la renta y qué se paga aparte?", "¿Los muebles y el internet ya están o los pones tú?"]),
   dict(t="list", eyebrow="PREGUNTA 3 Y 4", title="El día\na día", items=["¿Cuánto tarda en llegar cada persona del equipo?", "¿Dónde vas a recibir a tus clientes?"]),
   dict(t="list", eyebrow="PREGUNTA 5", title="Lo que\nviene", items=["Si en 6 meses son más, ¿te puedes cambiar a una más grande?"]),
@@ -145,6 +147,8 @@ dict(id="05", fecha="2027-01-13", dia="Mié", tipo="carrusel", pilar="Sedes · P
   dict(t="cover", img="Pol_of19_cap8_1.jpg", eyebrow="8 PERSONAS", title="¿SON 8 Y\nYA NO\nCABEN?", sub="Desliza y conoce la oficina 19"),
   dict(t="photo", img="Pol_of19_cap8_0.jpg", kicker="POLANCO · OFICINA 19", title="Ventanal a la calle", body="Con escritorios, sillas e internet."),
   dict(t="price", img="Pol_of19_cap8_4.jpg", eyebrow="OFICINA 19 · 8 PERSONAS", price="$36,000", unit="+ IVA / MES", body="Sujeto a disponibilidad."),
+  dict(t="photo", img="Pol_of8_cap9_1.jpg", kicker="POLANCO · OFICINA 8", title="¿Son 9?", body="$45,000 al mes + IVA. Sujeto a disponibilidad."),
+  dict(t="photo", img="Pol_of7_cap12_0.jpg", kicker="POLANCO · OFICINA 7", title="¿Son 12?", body="$56,000 al mes + IVA. Sujeto a disponibilidad."),
   dict(t="photo", img="Pol_portada.jpg", kicker="POLANCO · ÁREA COMÚN", title="Y cuando sales", body="Goldsmith 40, junto al Parque Lincoln. Tu perro es bienvenido."),
   dict(t="cta", title="VEN\nA VERLA", body="Agenda tu recorrido y trae a tu equipo."),
  ],
@@ -227,7 +231,7 @@ dict(id="08", fecha="2027-01-20", dia="Mié", tipo="reel", pilar="Sedes · Inter
   ("En la sede te esperan la cocina y el café.", ["Int_portada.jpg"]),
   ("Agenda tu recorrido y ven a verla.", ["END"]),
  ],
- hook="TU EQUIPO DE 11, EN INTERLOMAS",
+ musica="fondo-01.mp3", hook="TU EQUIPO DE 11, EN INTERLOMAS",
  ig="""Oficina 207, Interlomas. Para 11 personas, con luz natural y vista a la ciudad.
 
 Hay estacionamiento en el edificio y Paseo Interlomas queda a unos minutos.
@@ -277,7 +281,7 @@ Precios + IVA. thepool.mx
 # ---------------- SEMANA 4 ----------------
 dict(id="10", fecha="2027-01-25", dia="Lun", tipo="carrusel", pilar="Opciones · Domicilio fiscal",
  slides=[
-  dict(t="cover", img="Pol_of13_cap3_4.jpg", eyebrow="DOMICILIO FISCAL", title="TU CASA\nNO ES TU\nOFICINA.", sub="Desliza"),
+  dict(t="cover", img="Pol_of10_cap3_0.jpg", eyebrow="DOMICILIO FISCAL", title="TU CASA\nNO ES TU\nOFICINA.", sub="Desliza"),
   dict(t="list", eyebrow="PARA QUIÉN", title="Te sirve si", items=["Trabajas desde casa y no quieres dar esa dirección", "Acabas de abrir tu empresa", "Tu equipo es remoto"]),
   dict(t="list", eyebrow="ANTES DE CAMBIARLO", title="Pregunta\nesto", items=["A tu contador: qué trámite te toca", "A nosotros: en qué sede hay lugar", "Y si también quieres oficina o sala de juntas"]),
   dict(t="cta", title="PREGUNTA\nPOR TU SEDE", body="Escríbenos por DM y te mandamos costo y requisitos."),
@@ -299,13 +303,13 @@ Escríbenos y te mandamos costo y requisitos: thepool.mx
 
 dict(id="11", fecha="2027-01-27", dia="Mié", tipo="reel", pilar="Comunidad",
  voz=[
-  ("Tener oficina propia no es encerrarte.", ["Pol_of3_cap4_0.jpg"]),
+  ("Tener oficina propia no es encerrarte.", ["Ins_of55_cap4_0.jpg"]),
   ("Cierras la puerta cuando necesitas concentrarte.", ["Pol_of9_cap5_2.jpg"]),
-  ("Y sales por un café, a tomar aire o a platicar con el de al lado.", ["Int_portada.jpg", "Bos_portada.jpg", "Pol_portada.jpg"]),
+  ("Y sales por un café, a tomar aire o a platicar con el de al lado.", ["Ins_portada.jpg", "Bos_portada.jpg", "Pol_portada.jpg"]),
   ("Así se trabaja en The Pool.", ["SRa_portada.jpg"]),
   ("Ven a conocer tu sede.", ["END"]),
  ],
- hook="TU OFICINA, PERO CON VECINOS",
+ musica="fondo-01.mp3", hook="TU OFICINA, PERO CON VECINOS",
  ig="""Tu puerta cerrada cuando hay que concentrarse. El café y la plática cuando ya terminaste.
 
 ¿Tú eres de puerta cerrada o de área común?

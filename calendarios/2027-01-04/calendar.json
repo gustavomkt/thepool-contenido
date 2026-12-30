@@ -8,7 +8,7 @@
    "tipo": "carrusel",
    "pilar": "Opciones · Precios",
    "gancho": "¿CUÁNTO CUESTA UNA OFICINA?",
-   "version": 1,
+   "version": 2,
    "media": [
     "01.jpg",
     "02.jpg",
@@ -29,7 +29,7 @@
    "tipo": "reel",
    "pilar": "Sedes · Todas",
    "gancho": "ESTE AÑO, LA OFICINA CERCA",
-   "version": 1,
+   "version": 2,
    "media": [
     "portada.jpg",
     "reel.mp4"
@@ -51,13 +51,15 @@
    "tipo": "carrusel",
    "pilar": "Sedes · Insurgentes Sur",
    "gancho": "TU OFICINA FRENTE A GALERÍAS.",
-   "version": 1,
+   "version": 2,
    "media": [
     "01.jpg",
     "02.jpg",
     "03.jpg",
     "04.jpg",
     "05.jpg",
+    "06.jpg",
+    "07.jpg",
     "ThePool_03_linkedin.pdf"
    ],
    "copy_ig_fb": "Si vives o te mueves por Del Valle, Nápoles o Mixcoac, esta te queda cerca 📍\n\nThe Pool Insurgentes está en Centro Armand, frente a Galerías Insurgentes. Llegas en Metro, en Metrobús o en coche.\n\nOficinas para 2 personas desde $9,000 y para 4 desde $17,200 al mes. Sí, puedes traer a tu perro.\n\nAgenda tu recorrido en thepool.mx\n\nPrecios + IVA. Sujeto a disponibilidad.\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio #DelValle",
@@ -71,7 +73,7 @@
    "tipo": "carrusel",
    "pilar": "Opciones · Guía",
    "gancho": "5 PREGUNTAS ANTES DE RENTAR.",
-   "version": 1,
+   "version": 2,
    "media": [
     "01.jpg",
     "02.jpg",
@@ -91,13 +93,15 @@
    "tipo": "carrusel",
    "pilar": "Sedes · Polanco",
    "gancho": "¿SON 8 Y YA NO CABEN?",
-   "version": 1,
+   "version": 2,
    "media": [
     "01.jpg",
     "02.jpg",
     "03.jpg",
     "04.jpg",
     "05.jpg",
+    "06.jpg",
+    "07.jpg",
     "ThePool_05_linkedin.pdf"
    ],
    "copy_ig_fb": "Oficina 19, Polanco. Para 8 personas, con ventanal y ya amueblada.\n\nEstá en Goldsmith 40, junto al Parque Lincoln. Puedes traer a tu perro.\n\n$36,000 al mes + IVA. Sujeto a disponibilidad. Agenda tu recorrido en thepool.mx\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio #Polanco",
@@ -150,7 +154,7 @@
    "tipo": "reel",
    "pilar": "Sedes · Interlomas",
    "gancho": "TU EQUIPO DE 11, EN INTERLOMAS",
-   "version": 1,
+   "version": 2,
    "media": [
     "portada.jpg",
     "reel.mp4"
@@ -192,7 +196,7 @@
    "tipo": "carrusel",
    "pilar": "Opciones · Domicilio fiscal",
    "gancho": "TU CASA NO ES TU OFICINA.",
-   "version": 1,
+   "version": 2,
    "media": [
     "01.jpg",
     "02.jpg",
@@ -211,7 +215,7 @@
    "tipo": "reel",
    "pilar": "Comunidad",
    "gancho": "TU OFICINA, PERO CON VECINOS",
-   "version": 1,
+   "version": 2,
    "media": [
     "portada.jpg",
     "reel.mp4"
