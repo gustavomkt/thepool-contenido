@@ -73,17 +73,18 @@
    "tipo": "carrusel",
    "pilar": "Opciones · Guía",
    "gancho": "5 PREGUNTAS ANTES DE RENTAR.",
-   "version": 2,
+   "version": 3,
    "media": [
     "01.jpg",
     "02.jpg",
     "03.jpg",
     "04.jpg",
     "05.jpg",
+    "06.jpg",
     "ThePool_04_linkedin.pdf"
    ],
-   "copy_ig_fb": "Antes de firmar una oficina, pregunta esto 👇\n\n1. ¿Qué incluye la renta y qué se paga aparte?\n2. ¿Los muebles y el internet ya están?\n3. ¿Cuánto tarda en llegar cada persona del equipo?\n4. ¿Dónde vas a recibir a tus clientes?\n5. Si crecen, ¿se pueden cambiar a una más grande?\n\nGuárdalo para cuando vayas a ver oficinas.\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio",
-   "copy_linkedin": "5 preguntas antes de rentar una oficina, sea con nosotros o con quien sea:\n\n1. ¿Qué incluye la renta y qué se paga aparte?\n2. ¿Los muebles y el internet ya están o los pones tú?\n3. ¿Cuánto tarda en llegar cada persona del equipo?\n4. ¿Dónde vas a recibir a tus clientes?\n5. Si en 6 meses son más, ¿te puedes cambiar a una más grande?\n\n¿Cuál agregarías?\n\n#Oficinas #Pymes #CDMX",
+   "copy_ig_fb": "Antes de firmar una oficina, pregunta esto 👇\n\n1. ¿Qué incluye la renta y qué se paga aparte?\n2. ¿Los muebles y el internet ya están?\n3. ¿Cuánto tarda en llegar cada persona del equipo?\n4. ¿Dónde vas a recibir a tus clientes?\n5. Si crecen, ¿se pueden cambiar a una más grande?\n\nEn la última parte te contamos cómo es en The Pool. Agenda tu recorrido y resolvemos tus dudas: thepool.mx\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio",
+   "copy_linkedin": "5 preguntas antes de rentar una oficina, sea con nosotros o con quien sea:\n\n1. ¿Qué incluye la renta y qué se paga aparte?\n2. ¿Los muebles y el internet ya están o los pones tú?\n3. ¿Cuánto tarda en llegar cada persona del equipo?\n4. ¿Dónde vas a recibir a tus clientes?\n5. Si en 6 meses son más, ¿te puedes cambiar a una más grande?\n\nEn el documento te contamos cómo es en The Pool. ¿Qué otra pregunta agregarías?\n\n#Oficinas #Pymes #CDMX",
    "guion": []
   },
   {
@@ -93,7 +94,7 @@
    "tipo": "carrusel",
    "pilar": "Sedes · Polanco",
    "gancho": "¿SON 8 Y YA NO CABEN?",
-   "version": 2,
+   "version": 3,
    "media": [
     "01.jpg",
     "02.jpg",
@@ -195,8 +196,8 @@
    "dia": "Lun",
    "tipo": "carrusel",
    "pilar": "Opciones · Domicilio fiscal",
-   "gancho": "TU CASA NO ES TU OFICINA.",
-   "version": 2,
+   "gancho": "DOMICILIO FISCAL PARA TU EMPRESA.",
+   "version": 3,
    "media": [
     "01.jpg",
     "02.jpg",
@@ -204,8 +205,8 @@
     "04.jpg",
     "ThePool_10_linkedin.pdf"
    ],
-   "copy_ig_fb": "Si trabajas desde casa, tu dirección no tiene por qué estar en todas tus facturas.\n\nEn The Pool puedes tener tu domicilio fiscal, y si un día necesitas oficina o sala de juntas, ya sabes dónde.\n\nMándanos DM y te pasamos costo y requisitos.\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio #DomicilioFiscal",
-   "copy_linkedin": "¿Tu empresa sigue registrada en tu casa?\n\nCon el domicilio fiscal en The Pool tu negocio tiene una dirección propia aunque el equipo trabaje remoto. Antes de cambiarlo, revisa con tu contador qué trámite te corresponde.\n\nEscríbenos y te mandamos costo y requisitos: thepool.mx\n\n#DomicilioFiscal #Emprendedores #Pymes",
+   "copy_ig_fb": "Domicilio fiscal para tu empresa.\n\nSi trabajas desde casa, tu dirección no tiene por qué estar en todas tus facturas.\n\nEn The Pool puedes tener tu domicilio fiscal, y si un día necesitas oficina o sala de juntas, ya sabes dónde.\n\nMándanos DM y te pasamos costo y requisitos.\n\n#ThePoolMX #CoworkingCDMX #OficinasCDMX #OficinaDeBarrio #DomicilioFiscal",
+   "copy_linkedin": "Domicilio fiscal para tu empresa, sin usar la dirección de tu casa.\n\nCon el domicilio fiscal en The Pool, tu negocio tiene una dirección propia aunque el equipo trabaje remoto. Antes de cambiarlo, revisa con tu contador qué trámite te corresponde.\n\nEscríbenos y te mandamos costo y requisitos: thepool.mx\n\n#DomicilioFiscal #Emprendedores #Pymes",
    "guion": []
   },
   {

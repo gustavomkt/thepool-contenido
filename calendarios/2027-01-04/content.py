@@ -117,7 +117,8 @@ dict(id="04", fecha="2027-01-11", dia="Lun", tipo="carrusel", pilar="Opciones ·
   dict(t="list", eyebrow="PREGUNTA 1 Y 2", title="El costo\nreal", items=["¿Qué incluye la renta y qué se paga aparte?", "¿Los muebles y el internet ya están o los pones tú?"]),
   dict(t="list", eyebrow="PREGUNTA 3 Y 4", title="El día\na día", items=["¿Cuánto tarda en llegar cada persona del equipo?", "¿Dónde vas a recibir a tus clientes?"]),
   dict(t="list", eyebrow="PREGUNTA 5", title="Lo que\nviene", items=["Si en 6 meses son más, ¿te puedes cambiar a una más grande?"]),
-  dict(t="cta", title="HAZNOS\nLAS 5", body="Agenda un recorrido y trae la lista. Te contestamos ahí mismo."),
+  dict(t="list", eyebrow="NUESTRAS RESPUESTAS", title="Así es en\nThe Pool", items=["Muebles, internet, impresora y cafetería ya van incluidos", "5 sedes, para elegir la más cercana a tu equipo", "Recepción y salas para tus clientes", "Oficinas de 1 a 29 personas"], note="Sujeto a disponibilidad."),
+  dict(t="cta", title="AGENDA TU\nRECORRIDO", body="Conoce las oficinas y resolvemos todas tus dudas ahí mismo."),
  ],
  ig="""Antes de firmar una oficina, pregunta esto 👇
 
@@ -127,7 +128,7 @@ dict(id="04", fecha="2027-01-11", dia="Lun", tipo="carrusel", pilar="Opciones ·
 4. ¿Dónde vas a recibir a tus clientes?
 5. Si crecen, ¿se pueden cambiar a una más grande?
 
-Guárdalo para cuando vayas a ver oficinas.
+En la última parte te contamos cómo es en The Pool. Agenda tu recorrido y resolvemos tus dudas: thepool.mx
 
 """ + TAGS,
  li="""5 preguntas antes de rentar una oficina, sea con nosotros o con quien sea:
@@ -138,7 +139,7 @@ Guárdalo para cuando vayas a ver oficinas.
 4. ¿Dónde vas a recibir a tus clientes?
 5. Si en 6 meses son más, ¿te puedes cambiar a una más grande?
 
-¿Cuál agregarías?
+En el documento te contamos cómo es en The Pool. ¿Qué otra pregunta agregarías?
 
 #Oficinas #Pymes #CDMX"""),
 
@@ -149,8 +150,8 @@ dict(id="05", fecha="2027-01-13", dia="Mié", tipo="carrusel", pilar="Sedes · P
   dict(t="price", img="Pol_of19_cap8_4.jpg", eyebrow="OFICINA 19 · 8 PERSONAS", price="$36,000", unit="+ IVA / MES", body="Sujeto a disponibilidad."),
   dict(t="photo", img="Pol_of8_cap9_1.jpg", kicker="POLANCO · OFICINA 8", title="¿Son 9?", body="$45,000 al mes + IVA. Sujeto a disponibilidad."),
   dict(t="photo", img="Pol_of7_cap12_0.jpg", kicker="POLANCO · OFICINA 7", title="¿Son 12?", body="$56,000 al mes + IVA. Sujeto a disponibilidad."),
-  dict(t="photo", img="Pol_portada.jpg", kicker="POLANCO · ÁREA COMÚN", title="Y cuando sales", body="Goldsmith 40, junto al Parque Lincoln. Tu perro es bienvenido."),
-  dict(t="cta", title="VEN\nA VERLA", body="Agenda tu recorrido y trae a tu equipo."),
+  dict(t="photo", img="Pol_portada.jpg", kicker="POLANCO · ÁREA COMÚN", title="Tu oficina incluye áreas comunes", body="Cafetería, mesas para trabajar y recepción para tus visitas."),
+  dict(t="cta", title="VEN A VER\nTU OFICINA", body="Goldsmith 40, Polanco, junto al Parque Lincoln. Agenda tu recorrido."),
  ],
  ig="""Oficina 19, Polanco. Para 8 personas, con ventanal y ya amueblada.
 
@@ -281,21 +282,23 @@ Precios + IVA. thepool.mx
 # ---------------- SEMANA 4 ----------------
 dict(id="10", fecha="2027-01-25", dia="Lun", tipo="carrusel", pilar="Opciones · Domicilio fiscal",
  slides=[
-  dict(t="cover", img="Pol_of10_cap3_0.jpg", eyebrow="DOMICILIO FISCAL", title="TU CASA\nNO ES TU\nOFICINA.", sub="Desliza"),
-  dict(t="list", eyebrow="PARA QUIÉN", title="Te sirve si", items=["Trabajas desde casa y no quieres dar esa dirección", "Acabas de abrir tu empresa", "Tu equipo es remoto"]),
-  dict(t="list", eyebrow="ANTES DE CAMBIARLO", title="Pregunta\nesto", items=["A tu contador: qué trámite te toca", "A nosotros: en qué sede hay lugar", "Y si también quieres oficina o sala de juntas"]),
-  dict(t="cta", title="PREGUNTA\nPOR TU SEDE", body="Escríbenos por DM y te mandamos costo y requisitos."),
+  dict(t="cover", img="Pol_of10_cap3_0.jpg", eyebrow="SIN RENTAR OFICINA", title="DOMICILIO\nFISCAL PARA\nTU EMPRESA.", sub="Para no usar la dirección de tu casa"),
+  dict(t="list", eyebrow="DOMICILIO FISCAL", title="Te sirve si", items=["Trabajas desde casa y no quieres dar esa dirección", "Acabas de abrir tu empresa", "Tu equipo es remoto"]),
+  dict(t="list", eyebrow="ANTES DE CAMBIAR TU DOMICILIO FISCAL", title="Pregunta\nesto", items=["A tu contador: qué trámite te toca", "A nosotros: en qué sede hay lugar", "Y si también quieres oficina o sala de juntas"]),
+  dict(t="cta", title="TU DOMICILIO\nFISCAL EN\nTHE POOL", body="Escríbenos y te mandamos costo y requisitos."),
  ],
- ig="""Si trabajas desde casa, tu dirección no tiene por qué estar en todas tus facturas.
+ ig="""Domicilio fiscal para tu empresa.
+
+Si trabajas desde casa, tu dirección no tiene por qué estar en todas tus facturas.
 
 En The Pool puedes tener tu domicilio fiscal, y si un día necesitas oficina o sala de juntas, ya sabes dónde.
 
 Mándanos DM y te pasamos costo y requisitos.
 
 """ + TAGS + " #DomicilioFiscal",
- li="""¿Tu empresa sigue registrada en tu casa?
+ li="""Domicilio fiscal para tu empresa, sin usar la dirección de tu casa.
 
-Con el domicilio fiscal en The Pool tu negocio tiene una dirección propia aunque el equipo trabaje remoto. Antes de cambiarlo, revisa con tu contador qué trámite te corresponde.
+Con el domicilio fiscal en The Pool, tu negocio tiene una dirección propia aunque el equipo trabaje remoto. Antes de cambiarlo, revisa con tu contador qué trámite te corresponde.
 
 Escríbenos y te mandamos costo y requisitos: thepool.mx
 
